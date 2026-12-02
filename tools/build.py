@@ -226,6 +226,7 @@ def footer():
     <div class="container">
       <p>&copy; {YEAR} Building Repair Centre. All rights reserved.</p>
       <p><a href="/privacy/">Privacy</a></p>
+      <p>Website by <a href="https://bizitsolutions.com.au/" rel="nofollow noopener">BizIT Solutions</a></p>
     </div>
   </div>
 </footer>
